@@ -61,3 +61,13 @@ Run `UI_MOMENTS_CARD_CPU_RATE=4 npm run test:cards` to simulate a 4× CPU slowdo
 UI Moments is maintained by 观默 (Guanmo). Project code is licensed under MIT. Some component examples are built on open-source component libraries. Third-party code and fonts keep their own copyright notices and licenses; see [CREDITS.md](CREDITS.md).
 
 [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE) · [Third-party credits](CREDITS.md) · [Guanmo](https://x.com/guanmo_ai)
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=guanmo-ai%2Fui-moments&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=guanmo-ai/ui-moments&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=guanmo-ai/ui-moments&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=guanmo-ai/ui-moments&type=date&legend=top-left" />
+ </picture>
+</a>
