@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@fluentui/react-components": "9.75.2",
-    "@fluentui/react-motion": "9.16.5",
+    "@fluentui/react-motion": "9.16.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
