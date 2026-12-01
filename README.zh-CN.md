@@ -61,3 +61,13 @@ npm run test:cards
 UI Moments 由观默维护，项目代码采用 MIT 许可。部分组件示例基于开源组件库构建，第三方代码与字体保留各自的版权和许可证，详见 [CREDITS.md](CREDITS.md)。
 
 [贡献指南](CONTRIBUTING.md) · [MIT 许可证](LICENSE) · [第三方署名](CREDITS.md) · [观默](https://x.com/guanmo_ai)
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=guanmo-ai%2Fui-moments&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=guanmo-ai/ui-moments&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=guanmo-ai/ui-moments&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=guanmo-ai/ui-moments&type=date&legend=top-left" />
+ </picture>
+</a>
