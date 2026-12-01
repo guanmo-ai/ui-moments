@@ -7,7 +7,7 @@
     "@astryxdesign/core": "0.7.17",
     "@astryxdesign/lab": "0.7.17-canary.g72f2d7c",
     "@astryxdesign/theme-neutral": "0.7.17",
-    "@astryxdesign/vega": "0.7.17-canary.g72f2d7c",
+    "@astryxdesign/vega": "0.7.17-canary.gffd1fc0",
     "@heroicons/react": "2.2.0",
     "@stylexjs/stylex": "0.19.2",
     "react": "19.3.1",
