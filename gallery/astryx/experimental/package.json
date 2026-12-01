@@ -5,7 +5,7 @@
   "dependencies": {
     "@astryxdesign/charts": "0.7.17-canary.g72f2d7c",
     "@astryxdesign/core": "0.7.17",
-    "@astryxdesign/lab": "0.7.17-canary.g72f2d7c",
+    "@astryxdesign/lab": "0.7.17-canary.gffd1fc0",
     "@astryxdesign/theme-neutral": "0.7.17",
     "@astryxdesign/vega": "0.7.17-canary.g72f2d7c",
     "@heroicons/react": "2.2.0",
